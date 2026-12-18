@@ -1,6 +1,6 @@
 {
   "name": "podium",
-  "version": "1.0.2",
+  "version": "1.0.3",
   "description": "An indoor bike ride in the browser: Oak Creek and InSayner courses, a Bluetooth trainer and power meter.",
   "type": "module",
   "bin": {
